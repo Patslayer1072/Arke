@@ -57,8 +57,9 @@ Ground rules for the code:
   `HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services`).
 - Third-party shell extensions are never loaded into the Arke process; the Windows context
   menu is read in a separate `--shell-host` process.
-- UI text lives in `crates/app/locales/app.yml` and `crates/core/locales/core.yml`
-  (English, Traditional Chinese and Simplified Chinese).
+- UI text lives in `crates/app/locales/app.yml`, `crates/core/locales/core.yml` and
+  `crates/remote/locales/remote.yml` (English, Traditional and Simplified Chinese, Japanese,
+  German, Spanish, Brazilian Portuguese and French).
 - Anything Arke leaves on the system outside its own folders (a shortcut, a Credential Manager
   entry, the jump list, the search service) must also be undone by "Remove Arke from this PC"
   (`crates/app/src/uninstall.rs`). Try `arke --uninstall` only on a copy of the exe with
